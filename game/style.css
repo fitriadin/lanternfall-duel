@@ -207,3 +207,16 @@ button.ghost:hover { color: var(--cream); border-color: var(--amber-dark); }
   #app { grid-template-columns: 1fr 200px; }
   .card { width: 104px; height: 150px; } .game-title { font-size: 52px; }
 }
+/* short desktop windows (720p): shrink the table, keep every card readable */
+@media (max-height: 820px) {
+  .hero-bar { min-height: 44px; }
+  #foe-hand { height: 62px; }
+  .card-back { width: 46px; height: 62px; font-size: 19px; }
+  .board-row { height: 140px; }
+  .warden, .empty-slot { width: 100px; height: 132px; }
+  .warden .card-art { height: 34px; }
+  #my-hand { height: 172px; padding-top: 12px; }
+  #my-hand .card { width: 112px; height: 158px; }
+  #my-hand .card-art { height: 50px; }
+  .card-text { font-size: 10.5px; }
+}
