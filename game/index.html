@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lanternfall Duel — a card duel of keepers</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏮</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <main id="table-wrap">
+    <section id="foe-bar" class="hero-bar"></section>
+    <section id="foe-hand" class="hand-row backs" aria-label="Opponent hand"></section>
+    <section id="foe-board" class="board-row" aria-label="Opponent wardens"></section>
+    <div id="midline"><span id="banner">Lanternfall Duel</span></div>
+    <section id="my-board" class="board-row" aria-label="Your wardens"></section>
+    <section id="my-bar" class="hero-bar"></section>
+    <section id="my-hand" class="hand-row" aria-label="Your hand"></section>
+  </main>
+  <aside id="rail">
+    <div class="rail-title">🏮 Lanternfall</div>
+    <div id="turn-box"></div>
+    <button id="end-turn" class="primary">End Turn <kbd>E</kbd></button>
+    <button id="patron-btn"></button>
+    <button id="mulligan" class="ghost" hidden>↻ Redraw opening hand</button>
+    <div class="rail-row">
+      <button id="help-btn" class="ghost">How to play <kbd>H</kbd></button>
+      <button id="sound-btn" class="ghost">Sound: on <kbd>M</kbd></button>
+    </div>
+    <button id="restart-btn" class="ghost">New duel <kbd>R</kbd></button>
+    <h3>Duel log</h3>
+    <ol id="log"></ol>
+    <div id="hint">Click a glowing card to play it. Click a ready warden, then a target, to attack.</div>
+  </aside>
+</div>
+
+<div id="overlay"></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
